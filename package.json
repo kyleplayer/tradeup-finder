@@ -1,0 +1,11 @@
+{
+  "name": "cs2-tradeup-finder",
+  "version": "1.0.0",
+  "description": "CS2 Trade-Up Finder with auto price fetching",
+  "scripts": {
+    "fetch-prices": "node scripts/fetch-prices.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
